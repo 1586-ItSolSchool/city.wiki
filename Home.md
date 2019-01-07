@@ -1,11 +1,9 @@
 список полномочий модуля:
 https://docs.moodle.org/dev/NEWMODULE_Adding_capabilities . 
-* просматривать все транзакции mod/city:viewalltransactions  
 * редактировать любые транзакции mod/city:editalltransactions  
-* просматривать все трудоустройства mod/city:viewallcontracts  
 * редактировать все трудоустройства mod/city:editallcontracts  
 * комментировать от имени минэкономики mod/city:commentasminecon  
-* создавать компании  
+* создавать компании  mod/city:createcompanies
 
 база данных: https://app.sqldbm.com/MySQL/Share/OA0hkzRnTInwyQFBnoZM4kGFrngIE8md_DYjF4jNYw0
 
