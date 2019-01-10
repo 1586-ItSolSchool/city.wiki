@@ -16,3 +16,4 @@ https://docs.moodle.org/dev/NEWMODULE_Adding_capabilities .
 
 как создавать задачи:
 -
+* создай задачу
